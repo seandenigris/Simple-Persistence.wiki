@@ -17,3 +17,8 @@ map collect: [ :col |
 	rest := col copyWithout: canonical.
 	rest do: [ :e | e becomeForward: canonical ] ]
 ```
+Then you can confirm that the copies were merged with something like:
+```
+10 timesRepeat: [ Smalltalk garbageCollect ].
+RlEmail allInstances.
+```
