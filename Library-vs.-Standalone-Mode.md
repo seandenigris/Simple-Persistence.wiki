@@ -12,5 +12,5 @@ Before any libraries using SimplePersistence are loaded, evaluate `SpFileDatabas
 where
 ```smalltalk
 BaselineOfMyProject>>#setUpSimplePersistence
-	SpFileDatabase mainProjectName: 'MyProject'
+	SpFileDatabase mainProjectName: (self class name allButFirst: 'BaselineOf' size)
 ```
