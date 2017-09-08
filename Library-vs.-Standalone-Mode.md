@@ -12,7 +12,7 @@ Before any libraries using SimplePersistence are loaded, evaluate `SpFileDatabas
 where
 ```smalltalk
 BaselineOfMyProject>>#setUpSimplePersistence
-	SpFileDatabase mainProjectName: (self class name allButFirst: 'BaselineOf' size)
+	SpFileDatabase register: self
 ```
 
 Secondly, in your SpFileDatabaseSubclass class>>#initialize, send #setUp instead of explicitly setting up persistence. This will auto-detect if it is the "main project" or in "library mode".
