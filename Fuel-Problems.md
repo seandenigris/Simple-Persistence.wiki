@@ -9,5 +9,5 @@ FileLocator home / 'myfile.ston' writeStreamDo: [ :s | STON put: SimplePersisten
 ```
 And then in the target image:
 ```smalltalk
-FileLocator home / 'Downloads' / 'mu.ston' readStreamDo: [ :s | SimplePersistenceDB restoreRepositories: (STON fromStream: s) ].
+FileLocator home / 'myfile.ston' readStreamDo: [ :s | SimplePersistenceDB restoreRepositories: (STON fromStream: s) ].
 ```
